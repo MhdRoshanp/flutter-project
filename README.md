@@ -1,16 +1,50 @@
-# streamlined
+# 📱 ServiQ - Mobile Application
 
-A new Flutter project.
+ServiQ is a multi-service appointment scheduling system that allows users to discover services, view available time slots, and book appointments through a mobile application.
 
-## Getting Started
+This repository contains the **Flutter mobile application** of the ServiQ project.
 
-This project is a starting point for a Flutter application.
+## 🚀 About ServiQ
 
-A few resources to get you started if this is your first Flutter project:
+ServiQ is designed to simplify appointment scheduling for different types of businesses and service providers.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The system connects customers with businesses through a centralized appointment scheduling platform.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Example Services
+
+- 🏥 Hospitals
+- 💇 Barber Shops
+- 💅 Salons
+- 🍰 Dessert Shops
+- 🔧 Workshops
+- 🏢 Other Service-Based Businesses
+
+## ✨ Features
+
+- User registration and login
+- Browse available services
+- View business information
+- Check available appointment slots
+- Book appointments
+- Manage appointments
+- User-friendly mobile interface
+- Backend integration with Django
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Django
+- Python
+- REST API
+- MySQL / SQLite
+
+## 📂 Project Structure
+
+```text
+lib/
+├── screens/
+├── widgets/
+├── services/
+├── models/
+└── main.dart
